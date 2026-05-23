@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "977669711216",
+    "project_id": "freshchain-4243d",
+    "storage_bucket": "freshchain-4243d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977669711216:android:d102c7ae0621171fc49bb5",
+        "android_client_info": {
+          "package_name": "com.example.freshchain"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpu0mIlpkziv63nkesfOKDYkUxYXEknj8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
